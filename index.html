@@ -150,9 +150,9 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
     <div class="avatar">MR</div>
     <div>
       <div class="kicker">Data analytics portfolio</div>
-      <h1>Matheus Ribeiro</h1>
+      <h1>Matheus Andrade Ribeiro</h1>
       <div class="role">Business &amp; Data Analyst · Project Manager Professional (PMP)</div>
-      <p class="intro"> After years running operations and projects, I now build the analysis myself: SQL to answer the questions, Power BI and Excel to show the answers, and AI to move faster, with every number checked.</p>
+      <p class="intro">After years running operations and projects, I now build the analysis myself: SQL to answer the questions, Power BI and Excel to show the answers, and AI to move faster, with every number checked.</p>
       <div class="btns">
         <a class="btn primary" href="#projects">See the projects</a>
         <a class="btn ghost" href="https://github.com/matheusaribeiro" target="_blank" rel="noopener">GitHub profile</a>
@@ -175,9 +175,9 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
     <div class="sec-kicker">Toolkit</div>
     <h2>The tools behind the projects</h2>
     <div class="tools">
+      <div class="tool"><h3>Excel BI</h3><p>Power Query, Power Pivot and DAX for models and dashboards without leaving Excel.</p></div>
       <div class="tool"><h3>SQL · PostgreSQL</h3><p>Joins, aggregations, CASE logic, CTEs and views; data quality checks before any analysis.</p></div>
       <div class="tool"><h3>Power BI · DAX</h3><p>Star schemas, documented measures, report pages whose titles state the finding.</p></div>
-      <div class="tool"><h3>Excel BI</h3><p>Power Query, Power Pivot and DAX for models and dashboards without leaving Excel.</p></div>
       <div class="tool ai"><h3>AI-assisted work</h3><p>Claude to audit, refactor and speed up the build. I decide the scope and validate the results.</p></div>
     </div>
   </div>
@@ -186,8 +186,27 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
 <section id="projects">
   <div class="wrap">
     <div class="sec-kicker">Featured projects</div>
-    <h2>Three projects, three business questions</h2>
-    <p class="lead">Each project starts with a business question, ends with recommendations, and documents the data issues found along the way.</p>
+    <h2 style="margin-bottom:36px">Three projects, from Excel to SQL to Power BI</h2>
+
+    <article class="project">
+      <div class="shot"><img src="assets/hotel.jpg" alt="Hotel Performance Analytics: Excel dashboard" loading="lazy"></div>
+      <div class="body">
+        <div class="tags"><span class="tag">Excel</span><span class="tag">Power Query</span><span class="tag">Power Pivot</span><span class="tag">DAX</span></div>
+        <h3>Hotel Performance Analytics</h3>
+        <div class="stat"><div class="num">R$ 487K</div><div class="txt">lost to cancellations and no-shows: 9.4% of everything booked</div></div>
+        <dl class="pa">
+          <dt>Problem</dt><dd>Where does a hotel's revenue come from, and where is it leaking?</dd>
+          <dt>Approach</dt><dd>3,000 stays modeled in Power Pivot, 11 DAX measures reconciled to the source, and a one-screen Excel dashboard.</dd>
+          <dt>Results</dt><dd><b>Revenue comes from:</b> online travel agencies (51% of booking value) and Master Suites (21.6% of revenue from 12.5% of rooms).<br><b>Revenue leaks through:</b> cancellations (R$ 388K) and no-shows (R$ 99K).</dd>
+        </dl>
+        <div class="links">
+          <a class="main" href="https://github.com/matheusaribeiro/hotel-performance-analytics" target="_blank" rel="noopener">View repository</a>
+          <a href="https://github.com/matheusaribeiro/hotel-performance-analytics/raw/main/Hotel%20Performance%20Analytics.xlsx" download>Download Excel file</a>
+          <a href="https://github.com/matheusaribeiro/hotel-performance-analytics/blob/main/Hotel-Performance-Analytics-Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
+          <a href="https://github.com/matheusaribeiro/hotel-performance-analytics#-built-with-ai" target="_blank" rel="noopener">How it was built with AI</a>
+        </div>
+      </div>
+    </article>
 
     <article class="project">
       <div class="shot"><img src="assets/credit.jpg" alt="Credit Card Launch Analysis: Power BI overview page" loading="lazy"></div>
@@ -204,6 +223,7 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
           <a class="main" href="https://github.com/matheusaribeiro/credit-card-sql-analysis" target="_blank" rel="noopener">View repository</a>
           <a href="https://github.com/matheusaribeiro/credit-card-sql-analysis/blob/main/credit_card_analysis.sql" target="_blank" rel="noopener">SQL script</a>
           <a href="https://github.com/matheusaribeiro/credit-card-sql-analysis/blob/main/Credit%20Card%20Launch%20Analysis%20-%20Project%20Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
+          <a href="https://github.com/matheusaribeiro/credit-card-sql-analysis#built-with-ai" target="_blank" rel="noopener">How it was built with AI</a>
         </div>
       </div>
     </article>
@@ -222,24 +242,7 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
         <div class="links">
           <a class="main" href="https://github.com/matheusaribeiro/fleet-management-analytics" target="_blank" rel="noopener">View repository</a>
           <a href="https://github.com/matheusaribeiro/fleet-management-analytics/blob/main/Fleet%20Management%20Analytics%20-%20Project%20Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="shot"><img src="assets/hotel.jpg" alt="Hotel Performance Analytics: Excel dashboard" loading="lazy"></div>
-      <div class="body">
-        <div class="tags"><span class="tag">Excel</span><span class="tag">Power Query</span><span class="tag">Power Pivot</span><span class="tag">DAX</span></div>
-        <h3>Hotel Performance Analytics</h3>
-        <div class="stat"><div class="num">R$ 487K</div><div class="txt">lost to cancellations and no-shows: 9.4% of everything booked</div></div>
-        <dl class="pa">
-          <dt>Problem</dt><dd>Where does a hotel's revenue come from, and where is it leaking?</dd>
-          <dt>Approach</dt><dd>3,000 stays modeled in Power Pivot, 11 DAX measures reconciled to the source, and a one-screen Excel dashboard.</dd>
-          <dt>Results</dt><dd>Revenue grew 72% year over year; online travel agencies bring 51% of bookings; a Master Suite earns 2.4× a Standard room.</dd>
-        </dl>
-        <div class="links">
-          <a class="main" href="https://github.com/matheusaribeiro/hotel-performance-analytics" target="_blank" rel="noopener">View repository</a>
-          <a href="https://github.com/matheusaribeiro/hotel-performance-analytics/blob/main/Hotel-Performance-Analytics-Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
+          <a href="https://github.com/matheusaribeiro/fleet-management-analytics#built-with-ai" target="_blank" rel="noopener">How it was built with AI</a>
         </div>
       </div>
     </article>
@@ -256,7 +259,7 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
       <div class="ai-card mid"><h3>AI accelerates</h3><ul><li>Audits models and finds bugs</li><li>Refactors and documents the work</li><li>Builds report pages as code</li><li>Adds advanced techniques I am still learning</li></ul></div>
       <div class="ai-card"><h3>I decide and validate</h3><ul><li>Scope, audience and story</li><li>Reconcile every figure with the source</li><li>Redesign what doesn't work</li><li>Own the recommendations</li></ul></div>
     </div>
-    <p class="note">Each repository has a "Built with AI" table that separates my work from the AI's, so a reviewer can see exactly what I can do on my own.</p>
+    <p class="note">Each project's README has a "Built with AI" section that separates my work from the AI's. Use the <b>How it was built with AI</b> link on each project to go straight to it.</p>
   </div>
 </section>
 
@@ -278,6 +281,10 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
 </section>
 
 <section id="contact">
+  <div class="wrap">
+    <div class="sec-kicker" style="color:var(--light)">Contact</div>
+    <h2>Let's talk about data</h2>
+    <div class="btns" style="margin-top:26px">
       <a class="btn primary" href="mailto:ribeiroamatheus@gmail.com">Email me</a>
       <a class="btn ghost" href="https://github.com/matheusaribeiro" target="_blank" rel="noopener">GitHub</a>
     </div>

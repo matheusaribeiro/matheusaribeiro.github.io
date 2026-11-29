@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matheus Andrade Ribeiro · Data Analytics Portfolio</title>
+<meta name="description" content="Data analytics portfolio of Matheus Ribeiro: SQL, Power BI and Excel projects that turn raw data into business recommendations.">
+<meta property="og:title" content="Matheus Andrade Ribeiro · Data Analytics Portfolio">
+<meta property="og:description" content="SQL, Power BI and Excel projects that turn raw data into business recommendations.">
+<meta property="og:image" content="https://matheusaribeiro.github.io/assets/credit.jpg">
+<meta property="og:url" content="https://matheusaribeiro.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2545; --blue:#1F5AA6; --light:#9DC3E6; --orange:#E07A1F;
+  --ink:#1F2A37; --grey:#5B6770; --line:#E1E5EA; --bg:#F4F6F9; --white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:17px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(11,37,69,.97);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+nav .brand{color:#fff;font-weight:700;font-size:18px;letter-spacing:.2px}
+nav .brand span{color:var(--orange)}
+nav ul{display:flex;gap:26px;list-style:none}
+nav ul a{color:#C9D6E8;font-size:15px;font-weight:500}
+nav ul a:hover{color:#fff;text-decoration:none}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:80px 0 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--orange)}
+.hero .wrap{display:grid;grid-template-columns:200px 1fr;gap:56px;align-items:center}
+.avatar{width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,var(--blue),#123a6e);display:flex;align-items:center;justify-content:center;font-size:64px;font-weight:800;color:#fff;border:4px solid rgba(255,255,255,.15);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.kicker{font-size:14px;font-weight:700;letter-spacing:3px;color:var(--light);text-transform:uppercase;margin-bottom:12px}
+.hero h1{font-size:52px;line-height:1.1;font-weight:800;margin-bottom:14px}
+.hero .role{font-size:22px;color:#C9D6E8;margin-bottom:22px}
+.hero p.intro{font-size:18px;color:#DDE6F2;max-width:720px;margin-bottom:28px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px}
+.btn.primary{background:var(--orange);color:#fff}
+.btn.ghost{border:2px solid rgba(255,255,255,.35);color:#fff}
+.btn:hover{text-decoration:none;opacity:.9}
+
+/* credentials strip */
+.creds{background:var(--bg);border-bottom:1px solid var(--line)}
+.creds .wrap{display:flex;flex-wrap:wrap;gap:12px 36px;padding-top:22px;padding-bottom:22px;font-size:15px;color:var(--grey)}
+.creds b{color:var(--navy)}
+
+section{padding:76px 0}
+.sec-kicker{font-size:13px;font-weight:700;letter-spacing:3px;color:var(--blue);text-transform:uppercase;margin-bottom:10px}
+h2{font-size:34px;color:var(--navy);line-height:1.2;margin-bottom:14px}
+.lead{color:var(--grey);font-size:18px;max-width:760px;margin-bottom:40px}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tool{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:10px;padding:20px 22px;background:#fff}
+.tool h3{font-size:17px;color:var(--navy);margin-bottom:6px}
+.tool p{font-size:14.5px;color:var(--grey);line-height:1.5}
+.tool.ai{border-top-color:var(--orange)}
+
+/* projects */
+#projects{background:var(--bg)}
+.project{display:grid;grid-template-columns:1.05fr 1fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:32px;box-shadow:0 1px 2px rgba(11,37,69,.04)}
+.project:nth-child(even) .shot{order:2}
+.shot{background:#E9EDF2;display:flex;align-items:center;justify-content:center;padding:22px}
+.shot img{width:100%;border-radius:8px;border:1px solid var(--line);display:block}
+.body{padding:32px 34px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tag{font-size:12.5px;font-weight:600;color:var(--blue);background:#EAF1FA;border-radius:20px;padding:4px 11px}
+.tag.ai{color:#9A4F0D;background:#FCEEDF}
+.project h3{font-size:24px;color:var(--navy);line-height:1.25;margin-bottom:16px}
+.stat{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.stat .num{font-size:38px;font-weight:800;color:var(--orange);line-height:1;white-space:nowrap}
+.stat .txt{font-size:15px;color:var(--grey);line-height:1.4}
+.pa{display:grid;grid-template-columns:96px 1fr;gap:6px 14px;font-size:15px;margin-bottom:22px}
+.pa dt{font-weight:700;color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:1px;padding-top:2px}
+.pa dd{color:var(--ink);line-height:1.5}
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links a{font-size:14px;font-weight:600;padding:9px 15px;border-radius:7px;border:1.5px solid var(--blue);color:var(--blue)}
+.links a.main{background:var(--blue);color:#fff}
+.links a:hover{text-decoration:none;opacity:.88}
+
+/* AI */
+.ai-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ai-card{border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:12px;padding:26px 26px}
+.ai-card.mid{border-top-color:var(--orange)}
+.ai-card h3{font-size:19px;color:var(--navy);margin-bottom:10px}
+.ai-card ul{padding-left:18px;color:var(--ink);font-size:15.5px}
+.ai-card li{margin-bottom:6px}
+.note{margin-top:26px;color:var(--grey);font-size:15.5px;max-width:860px}
+
+/* background */
+#about{background:var(--bg)}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}
+.about p{margin-bottom:16px;font-size:17px}
+.facts{display:grid;gap:14px}
+.fact{background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:10px;padding:16px 20px}
+.fact b{display:block;color:var(--navy);font-size:16px}
+.fact span{color:var(--grey);font-size:14.5px}
+
+/* contact */
+#contact{background:var(--navy);color:#fff;text-align:center}
+#contact h2{color:#fff}
+#contact p{color:#C9D6E8;font-size:18px;margin-bottom:28px}
+#contact .btns{justify-content:center}
+footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;padding:22px 0}
+
+@media (max-width:900px){
+  nav ul{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:28px;text-align:left}
+  .avatar{width:130px;height:130px;font-size:42px}
+  .hero h1{font-size:38px}
+  .tools,.ai-grid{grid-template-columns:1fr 1fr}
+  .project{grid-template-columns:1fr}
+  .project:nth-child(even) .shot{order:0}
+  .about{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .tools,.ai-grid{grid-template-columns:1fr}
+  .body{padding:24px 22px}
+  .pa{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Matheus Ribeiro<span>.</span></a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#ai">How I work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://github.com/matheusaribeiro" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="avatar">MR</div>
+    <div>
+      <div class="kicker">Data analytics portfolio</div>
+      <h1>Matheus Ribeiro</h1>
+      <div class="role">Business &amp; Data Analyst · Project Manager Professional (PMP)</div>
+      <p class="intro"> After years running operations and projects, I now build the analysis myself: SQL to answer the questions, Power BI and Excel to show the answers, and AI to move faster, with every number checked.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See the projects</a>
+        <a class="btn ghost" href="https://github.com/matheusaribeiro" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="creds">
+  <div class="wrap">
+    <span><b>PMP</b> certified</span>
+    <span><b>MBA</b>, Duke University</span>
+    <span><b>Business Analysis Diploma</b>, Fanshawe College</span>
+    <span>Based in <b>Ontario, Canada</b></span>
+  </div>
+</div>
+
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-kicker">Toolkit</div>
+    <h2>The tools behind the projects</h2>
+    <div class="tools">
+      <div class="tool"><h3>SQL · PostgreSQL</h3><p>Joins, aggregations, CASE logic, CTEs and views; data quality checks before any analysis.</p></div>
+      <div class="tool"><h3>Power BI · DAX</h3><p>Star schemas, documented measures, report pages whose titles state the finding.</p></div>
+      <div class="tool"><h3>Excel BI</h3><p>Power Query, Power Pivot and DAX for models and dashboards without leaving Excel.</p></div>
+      <div class="tool ai"><h3>AI-assisted work</h3><p>Claude to audit, refactor and speed up the build. I decide the scope and validate the results.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-kicker">Featured projects</div>
+    <h2>Three projects, three business questions</h2>
+    <p class="lead">Each project starts with a business question, ends with recommendations, and documents the data issues found along the way.</p>
+
+    <article class="project">
+      <div class="shot"><img src="assets/credit.jpg" alt="Credit Card Launch Analysis: Power BI overview page" loading="lazy"></div>
+      <div class="body">
+        <div class="tags"><span class="tag">SQL · PostgreSQL</span><span class="tag">Power BI</span><span class="tag ai">AI-assisted</span></div>
+        <h3>Credit Card Launch Analysis</h3>
+        <div class="stat"><div class="num">34%</div><div class="txt">of all spend comes from one segment that is only 22% of customers</div></div>
+        <dl class="pa">
+          <dt>Problem</dt><dd>A bank wants to launch a credit card. Who would use it most, and for what?</dd>
+          <dt>Approach</dt><dd>4,000 customers and 864,000 spend records analyzed in PostgreSQL; the SQL output feeds a 4-page Power BI report.</dd>
+          <dt>Results</dt><dd>Found and fixed a bug in the key metric (42.95% income utilization), sized the core segment and proposed 5 card features.</dd>
+        </dl>
+        <div class="links">
+          <a class="main" href="https://github.com/matheusaribeiro/credit-card-sql-analysis" target="_blank" rel="noopener">View repository</a>
+          <a href="https://github.com/matheusaribeiro/credit-card-sql-analysis/blob/main/credit_card_analysis.sql" target="_blank" rel="noopener">SQL script</a>
+          <a href="https://github.com/matheusaribeiro/credit-card-sql-analysis/blob/main/Credit%20Card%20Launch%20Analysis%20-%20Project%20Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="shot"><img src="assets/fleet.jpg" alt="Fleet Management Analytics: Power BI executive overview" loading="lazy"></div>
+      <div class="body">
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag ai">AI-assisted</span></div>
+        <h3>Fleet Management Analytics</h3>
+        <div class="stat"><div class="num">R$ 3.3M</div><div class="txt">of fuel spend above what each vehicle's registered consumption implies</div></div>
+        <dl class="pa">
+          <dt>Problem</dt><dd>A delivery company needed one view of revenue and cost by vehicle, region and time.</dd>
+          <dt>Approach</dt><dd>3 raw sources cleaned in Power Query, a star schema, 42 documented DAX measures and a 4-page report.</dd>
+          <dt>Results</dt><dd>5 vehicles cause over half of the excess fuel cost; 8 of 31 vehicles sat idle; an answer-key error found and documented.</dd>
+        </dl>
+        <div class="links">
+          <a class="main" href="https://github.com/matheusaribeiro/fleet-management-analytics" target="_blank" rel="noopener">View repository</a>
+          <a href="https://github.com/matheusaribeiro/fleet-management-analytics/blob/main/Fleet%20Management%20Analytics%20-%20Project%20Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="shot"><img src="assets/hotel.jpg" alt="Hotel Performance Analytics: Excel dashboard" loading="lazy"></div>
+      <div class="body">
+        <div class="tags"><span class="tag">Excel</span><span class="tag">Power Query</span><span class="tag">Power Pivot</span><span class="tag">DAX</span></div>
+        <h3>Hotel Performance Analytics</h3>
+        <div class="stat"><div class="num">R$ 487K</div><div class="txt">lost to cancellations and no-shows: 9.4% of everything booked</div></div>
+        <dl class="pa">
+          <dt>Problem</dt><dd>Where does a hotel's revenue come from, and where is it leaking?</dd>
+          <dt>Approach</dt><dd>3,000 stays modeled in Power Pivot, 11 DAX measures reconciled to the source, and a one-screen Excel dashboard.</dd>
+          <dt>Results</dt><dd>Revenue grew 72% year over year; online travel agencies bring 51% of bookings; a Master Suite earns 2.4× a Standard room.</dd>
+        </dl>
+        <div class="links">
+          <a class="main" href="https://github.com/matheusaribeiro/hotel-performance-analytics" target="_blank" rel="noopener">View repository</a>
+          <a href="https://github.com/matheusaribeiro/hotel-performance-analytics/blob/main/Hotel-Performance-Analytics-Deck.pdf" target="_blank" rel="noopener">Project deck (PDF)</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="ai">
+  <div class="wrap">
+    <div class="sec-kicker">How I work</div>
+    <h2>Built by me, accelerated with AI, validated by me</h2>
+    <p class="lead">Every project shows what I built, what AI added, and how I checked the result.</p>
+    <div class="ai-grid">
+      <div class="ai-card"><h3>I build the foundation</h3><ul><li>Frame the business question</li><li>Load, clean and model the data</li><li>Write the core SQL and measures</li><li>Answer the brief's questions</li></ul></div>
+      <div class="ai-card mid"><h3>AI accelerates</h3><ul><li>Audits models and finds bugs</li><li>Refactors and documents the work</li><li>Builds report pages as code</li><li>Adds advanced techniques I am still learning</li></ul></div>
+      <div class="ai-card"><h3>I decide and validate</h3><ul><li>Scope, audience and story</li><li>Reconcile every figure with the source</li><li>Redesign what doesn't work</li><li>Own the recommendations</li></ul></div>
+    </div>
+    <p class="note">Each repository has a "Built with AI" table that separates my work from the AI's, so a reviewer can see exactly what I can do on my own.</p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="sec-kicker">About</div>
+      <h2>From running operations to analyzing them</h2>
+      <p>I spent years on the business side of data: managing operations and projects at Amazon fulfillment centers in the U.S. and the U.K., and leading projects in packaging, printing and real estate.</p>
+      <p>That experience shapes how I analyze data. I start from the decision someone has to make, look for what the numbers don't explain, and report problems in the data as clearly as the findings.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Operations &amp; project management</b><span>Amazon fulfillment centers, U.S. and U.K.</span></div>
+      <div class="fact"><b>Project Manager since 2020</b><span>Real estate investment company</span></div>
+      <div class="fact"><b>MBA, Duke University</b><span>Plus a Business Analysis Diploma from Fanshawe College</span></div>
+      <div class="fact"><b>PMP certified</b><span>Project Management Professional</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-kicker" style="color:var(--light)">Contact</div>
+    <h2>Let's talk about data</h2>
+    <p>Open to Business Analyst and Data Analyst roles in the Greater Toronto Area.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:ribeiroamatheus@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://github.com/matheusaribeiro" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>Matheus Ribeiro · Data Analytics Portfolio · Projects built on simulated company data</footer>
+
+</body>
+</html>

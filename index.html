@@ -53,6 +53,7 @@ nav ul a:hover{color:#fff;text-decoration:none}
 .creds{background:var(--bg);border-bottom:1px solid var(--line)}
 .creds .wrap{display:flex;flex-wrap:wrap;gap:12px 36px;padding-top:22px;padding-bottom:22px;font-size:15px;color:var(--grey)}
 .creds b{color:var(--navy)}
+.creds a.verify{font-weight:600;color:var(--blue)}
 
 section{padding:76px 0}
 .sec-kicker{font-size:13px;font-weight:700;letter-spacing:3px;color:var(--blue);text-transform:uppercase;margin-bottom:10px}
@@ -147,12 +148,12 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
 
 <header class="hero" id="top">
   <div class="wrap">
-    <div class="avatar">MR</div>
+    <div class="avatar"><img src="assets/photo.jpg" alt="Matheus Andrade Ribeiro"></div>
     <div>
       <div class="kicker">Data analytics portfolio</div>
       <h1>Matheus Andrade Ribeiro</h1>
       <div class="role">Business &amp; Data Analyst · Project Manager Professional (PMP)</div>
-      <p class="intro">After years running operations and projects, I now build the analysis myself: SQL to answer the questions, Power BI and Excel to show the answers, and AI to move faster, with every number checked.</p>
+      <p class="intro">Years of running operations and projects taught me which numbers drive decisions. Now I build the analysis myself: SQL to answer the questions, Excel and Power BI to show the answers, and AI to move faster.</p>
       <div class="btns">
         <a class="btn primary" href="#projects">See the projects</a>
         <a class="btn ghost" href="https://github.com/matheusaribeiro" target="_blank" rel="noopener">GitHub profile</a>
@@ -163,9 +164,9 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
 
 <div class="creds">
   <div class="wrap">
-    <span><b>PMP</b> certified</span>
+    <span><b>PMP</b> certified · <a class="verify" href="https://www.credly.com/badges/5f4b9434-e9f8-405d-a1be-ddb25f5366a8/public_url" target="_blank" rel="noopener">Verify on Credly ↗</a></span>
     <span><b>MBA</b>, Duke University</span>
-    <span><b>Business Analysis Diploma</b>, Fanshawe College</span>
+    <span><b>Graduate Certificate in Business Analysis</b>, Fanshawe College · <a class="verify" href="https://www.parchment.com/lp/award/2e4a02f2-c465-4ff3-959f-8173c44f0f4b" target="_blank" rel="noopener">Verify on Parchment ↗</a></span>
     <span>Based in <b>Ontario, Canada</b></span>
   </div>
 </div>
@@ -217,7 +218,7 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
         <dl class="pa">
           <dt>Problem</dt><dd>A bank wants to launch a credit card. Who would use it most, and for what?</dd>
           <dt>Approach</dt><dd>4,000 customers and 864,000 spend records analyzed in PostgreSQL; the SQL output feeds a 4-page Power BI report.</dd>
-          <dt>Results</dt><dd>Found and fixed a bug in the key metric (42.95% income utilization), sized the core segment and proposed 5 card features.</dd>
+          <dt>Results</dt><dd><b>Who:</b> salaried IT employees aged 25–45, who are 22% of customers but 34% of all spend. IT employees also spend the largest share of their income (50.9%).<br><b>For what:</b> bills (19.8% of spend), groceries (16.3%) and electronics (15.0%). The report turns this into 5 card features, led by cashback in these three categories.</dd>
         </dl>
         <div class="links">
           <a class="main" href="https://github.com/matheusaribeiro/credit-card-sql-analysis" target="_blank" rel="noopener">View repository</a>
@@ -233,11 +234,11 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
       <div class="body">
         <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag ai">AI-assisted</span></div>
         <h3>Fleet Management Analytics</h3>
-        <div class="stat"><div class="num">R$ 3.3M</div><div class="txt">of fuel spend above what each vehicle's registered consumption implies</div></div>
+        <div class="stat"><div class="num">R$ 3.3M</div><div class="txt">of fuel spend above each vehicle's expected consumption</div></div>
         <dl class="pa">
-          <dt>Problem</dt><dd>A delivery company needed one view of revenue and cost by vehicle, region and time.</dd>
+          <dt>Problem</dt><dd>Where does a delivery company make and lose money?</dd>
           <dt>Approach</dt><dd>3 raw sources cleaned in Power Query, a star schema, 42 documented DAX measures and a 4-page report.</dd>
-          <dt>Results</dt><dd>5 vehicles cause over half of the excess fuel cost; 8 of 31 vehicles sat idle; an answer-key error found and documented.</dd>
+          <dt>Results</dt><dd><b>Money is lost on fuel:</b> it is 92.6% of operating cost, and every month the fleet runs 27% below its expected fuel efficiency, a R$ 3.35M gap.<br><b>By vehicle:</b> 5 vehicles cause over half of that excess, and 8 of 31 never made a delivery.<br><b>By region:</b> 99.6% of revenue comes from Santa Catarina and Paraná, and none from the home state.</dd>
         </dl>
         <div class="links">
           <a class="main" href="https://github.com/matheusaribeiro/fleet-management-analytics" target="_blank" rel="noopener">View repository</a>
@@ -260,6 +261,7 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
       <div class="ai-card"><h3>I decide and validate</h3><ul><li>Scope, audience and story</li><li>Reconcile every figure with the source</li><li>Redesign what doesn't work</li><li>Own the recommendations</li></ul></div>
     </div>
     <p class="note">Each project's README has a "Built with AI" section that separates my work from the AI's. Use the <b>How it was built with AI</b> link on each project to go straight to it.</p>
+    <p class="note" style="margin-top:12px">Project Management Institute badge: <b>Generative AI Overview for Project Managers</b> · <a href="https://www.credly.com/badges/80254353-ca1e-47d9-8861-f2d930f8df7e/public_url" target="_blank" rel="noopener">verify on Credly ↗</a></p>
   </div>
 </section>
 
@@ -274,8 +276,8 @@ footer{background:#081b33;color:#8FA3BF;font-size:13.5px;text-align:center;paddi
     <div class="facts">
       <div class="fact"><b>Operations &amp; project management</b><span>Amazon fulfillment centers, U.S. and U.K.</span></div>
       <div class="fact"><b>Project Manager since 2020</b><span>Real estate investment company</span></div>
-      <div class="fact"><b>MBA, Duke University</b><span>Plus a Business Analysis Diploma from Fanshawe College</span></div>
-      <div class="fact"><b>PMP certified</b><span>Project Management Professional</span></div>
+      <div class="fact"><b>MBA, Duke University</b><span>Plus a Graduate Certificate in Business Analysis from Fanshawe College · <a href="https://www.parchment.com/lp/award/2e4a02f2-c465-4ff3-959f-8173c44f0f4b" target="_blank" rel="noopener">verify ↗</a></span></div>
+      <div class="fact"><b>PMP certified</b><span>Project Management Professional · <a href="https://www.credly.com/badges/5f4b9434-e9f8-405d-a1be-ddb25f5366a8/public_url" target="_blank" rel="noopener">verify on Credly ↗</a></span></div>
     </div>
   </div>
 </section>
